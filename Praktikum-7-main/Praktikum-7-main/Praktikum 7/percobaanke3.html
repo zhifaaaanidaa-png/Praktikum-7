@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Ubah DOM</title>
+</head>
+<body>
+    <h2  id="judul">Selamat datang </h2>
+    <button id="btnUbah">ubah tampilan</button>
+
+    <script>
+        function ubahTampilan() {
+            const judul = document.getElementById("judul");
+            judul.textContent = "Belajar DOM javascript";
+            judul.style.color = "grey";
+        }
+
+        document.getElementById("btnUbah")
+            .addEventListener("click", ubahTampilan)
+
+    </script>
+
+
+</body>
+</html>
